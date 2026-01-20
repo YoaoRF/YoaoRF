@@ -1,6 +1,12 @@
 <h1 align="center"><b>Hi , I'm Yoao Rodriguez </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-🌱 I’m currently learning **WEB Development Full-Stack**
+<p>
+        Soy estudiante y estoy aprendiendo Desarrollo Web Full Stack, enfocándome en mejorar con proyectos prácticos y constantes.
+        Me interesa entender cómo se construye una aplicación completa: desde la interfaz hasta la lógica, las APIs y la conexión con bases de datos.
+      </p>
+      <p>
+        Trabajo principalmente con HTML, CSS y JavaScript, reforzando React para crear interfaces más dinámicas.
+        También practico el back-end con Node/Express y bases de datos como MySQL y MongoDB, usando Git y GitHub para mantener un flujo de trabajo ordenado y documentar mis proyectos.**
 <img align="right" alt="Coding" width="300" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
 
 
